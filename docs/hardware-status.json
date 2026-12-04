@@ -1,0 +1,19 @@
+{
+  "monitor": "AOC 22B30HM23",
+  "verified": [
+    "Brightness (VCP 0x10)",
+    "Contrast (VCP 0x12)",
+    "Red gain (VCP 0x16)"
+  ],
+  "implementedNotVerified": [
+    "Green gain (VCP 0x18): unit-tested only",
+    "Blue gain (VCP 0x1A): unit-tested only",
+    "Input switching (VCP 0x60): implemented, never tested on hardware",
+    "Windows display changes (resolution, refresh rate, orientation): implemented and tested against fakes only",
+    "Profile display changes: implemented, off by default, never tested on hardware"
+  ],
+  "limitations": [
+    "Color preset (VCP 0x14): a write was rejected by the monitor with I2C error 0xC0262582; the feature is not offered as working",
+    "Only one monitor model has been tested; other models are unverified"
+  ]
+}

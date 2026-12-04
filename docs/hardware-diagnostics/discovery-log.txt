@@ -1,0 +1,14 @@
+T+0.000s [Information] MonitorDiagnosticService: Discovery started (read-only) on Microsoft Windows 10.0.26200 X64
+T+0.005s [Information] MonitorDiagnosticService: Windows reports 1 display device(s)
+T+0.006s [Information] MonitorDiagnosticService: Enumerated 1 display monitor(s) (HMONITOR)
+T+0.015s [Information] MonitorDiagnosticService: \\.\DISPLAY11: 1 physical monitor(s)
+T+0.018s [Information] MonitorDiagnosticService: Inspecting monitor #0 'Generic PnP Monitor' on \\.\DISPLAY11
+T+1.311s [Information] MonitorDiagnosticService: Monitor #0: capabilities fetched on attempt 1, 298 chars, 23 VCP code(s), 0 parse issue(s)
+T+1.372s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x10 (Brightness) = 90 (max 100) on attempt 1
+T+1.430s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x12 (Contrast) = 50 (max 100) on attempt 1
+T+1.488s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x14 (Color preset) = 11 (max (null)) on attempt 1
+T+1.545s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x16 (Red gain) = 54 (max 100) on attempt 1
+T+1.602s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x18 (Green gain) = 46 (max 100) on attempt 1
+T+1.659s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x1A (Blue gain) = 43 (max 100) on attempt 1
+T+1.716s [Information] MonitorDiagnosticService: Monitor #0: VCP 0x60 (Input source) = 17 (max (null)) on attempt 1
+T+1.719s [Information] MonitorDiagnosticService: Discovery finished: Completed, 1 physical monitor(s)

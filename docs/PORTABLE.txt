@@ -1,0 +1,9 @@
+AOC Control Center - portable build
+
+Unzip this folder anywhere and run AocControlCenter.exe. No installer, no administrator rights, no registry entries.
+
+- Profiles, settings and recovery snapshots are stored in %LOCALAPPDATA%\AocControlCenter, the same place the installed version uses.
+  Deleting this folder never deletes them.
+- Do not run the portable and the installed copy at the same time: only one instance can run.
+- The build is not code-signed. Check the SHA-256 checksum (SHA256SUMS.txt) before running it.
+- Hardware status: brightness, contrast and red gain verified on an AOC 22B30HM23; everything else is implemented but not yet verified on hardware.

@@ -1,0 +1,16 @@
+AOC Control Center
+
+Controls an AOC 22B30HM23 monitor from Windows: picture, color, input, Windows display modes, profiles and automation.
+
+Before you install
+- This build is not code-signed. Windows SmartScreen may warn that the publisher is unknown. Check the SHA-256 checksum of this installer against the one published with the release.
+- No administrator rights are needed. The program is installed for your user account by default.
+- Nothing starts with Windows unless you turn it on inside the app.
+- Your profiles, settings and recovery snapshots are stored in %LOCALAPPDATA%\AocControlCenter. Upgrading keeps them. Uninstalling also keeps them, so a recovery snapshot is never deleted silently.
+
+Hardware status
+- Physically verified on an AOC 22B30HM23: brightness, contrast and red gain.
+- Implemented but not yet verified on hardware: green and blue gain, input switching and Windows display changes.
+- A color preset write was rejected by the monitor (I2C error 0xC0262582).
+
+This software is not affiliated with or endorsed by AOC.

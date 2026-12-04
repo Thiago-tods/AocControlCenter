@@ -1,0 +1,421 @@
+{
+  "SchemaVersion": 1,
+  "GeneratedAtUtc": "<timestamp-redacted>",
+  "Status": "Completed",
+  "Monitors": [
+    {
+      "Index": 0,
+      "Description": "Generic PnP Monitor",
+      "HardwareId": "AOC2203",
+      "Display": "\\\\.\\DISPLAY11",
+      "CapabilitiesStatus": "Succeeded",
+      "MccsVersion": "2.2",
+      "SupportedCodes": [
+        {
+          "Code": 2,
+          "CodeHex": "0x02",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 4,
+          "CodeHex": "0x04",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 5,
+          "CodeHex": "0x05",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 8,
+          "CodeHex": "0x08",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 16,
+          "CodeHex": "0x10",
+          "Name": "Brightness",
+          "IsCataloged": true,
+          "Kind": "Continuous",
+          "ReadStatus": "Readable",
+          "Values": [],
+          "CurrentValue": {
+            "Current": 90,
+            "Maximum": 100,
+            "TypeCode": "SetParameter",
+            "Percent": 90
+          }
+        },
+        {
+          "Code": 18,
+          "CodeHex": "0x12",
+          "Name": "Contrast",
+          "IsCataloged": true,
+          "Kind": "Continuous",
+          "ReadStatus": "Readable",
+          "Values": [],
+          "CurrentValue": {
+            "Current": 50,
+            "Maximum": 100,
+            "TypeCode": "SetParameter",
+            "Percent": 50
+          }
+        },
+        {
+          "Code": 20,
+          "CodeHex": "0x14",
+          "Name": "Color preset",
+          "IsCataloged": true,
+          "Kind": "NonContinuous",
+          "ReadStatus": "Readable",
+          "Values": [
+            {
+              "Value": 1,
+              "Description": "sRGB",
+              "ValueHex": "0x01"
+            },
+            {
+              "Value": 5,
+              "Description": "6500 K",
+              "ValueHex": "0x05"
+            },
+            {
+              "Value": 6,
+              "Description": "7500 K",
+              "ValueHex": "0x06"
+            },
+            {
+              "Value": 8,
+              "Description": "9300 K",
+              "ValueHex": "0x08"
+            },
+            {
+              "Value": 11,
+              "Description": "User 1",
+              "ValueHex": "0x0B"
+            }
+          ],
+          "CurrentValue": {
+            "Current": 11,
+            "TypeCode": "SetParameter",
+            "Description": "User 1"
+          }
+        },
+        {
+          "Code": 22,
+          "CodeHex": "0x16",
+          "Name": "Red gain",
+          "IsCataloged": true,
+          "Kind": "Continuous",
+          "ReadStatus": "Readable",
+          "Values": [],
+          "CurrentValue": {
+            "Current": 54,
+            "Maximum": 100,
+            "TypeCode": "SetParameter",
+            "Percent": 54
+          }
+        },
+        {
+          "Code": 24,
+          "CodeHex": "0x18",
+          "Name": "Green gain",
+          "IsCataloged": true,
+          "Kind": "Continuous",
+          "ReadStatus": "Readable",
+          "Values": [],
+          "CurrentValue": {
+            "Current": 46,
+            "Maximum": 100,
+            "TypeCode": "SetParameter",
+            "Percent": 46
+          }
+        },
+        {
+          "Code": 26,
+          "CodeHex": "0x1A",
+          "Name": "Blue gain",
+          "IsCataloged": true,
+          "Kind": "Continuous",
+          "ReadStatus": "Readable",
+          "Values": [],
+          "CurrentValue": {
+            "Current": 43,
+            "Maximum": 100,
+            "TypeCode": "SetParameter",
+            "Percent": 43
+          }
+        },
+        {
+          "Code": 82,
+          "CodeHex": "0x52",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 96,
+          "CodeHex": "0x60",
+          "Name": "Input source",
+          "IsCataloged": true,
+          "Kind": "NonContinuous",
+          "ReadStatus": "Readable",
+          "Values": [
+            {
+              "Value": 1,
+              "Description": "VGA-1",
+              "ValueHex": "0x01"
+            },
+            {
+              "Value": 17,
+              "Description": "HDMI-1",
+              "ValueHex": "0x11"
+            }
+          ],
+          "CurrentValue": {
+            "Current": 17,
+            "TypeCode": "SetParameter",
+            "Description": "HDMI-1"
+          }
+        },
+        {
+          "Code": 134,
+          "CodeHex": "0x86",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "NonContinuous",
+          "ReadStatus": "NotAttempted",
+          "Values": [
+            {
+              "Value": 2,
+              "ValueHex": "0x02"
+            },
+            {
+              "Value": 5,
+              "ValueHex": "0x05"
+            }
+          ]
+        },
+        {
+          "Code": 182,
+          "CodeHex": "0xB6",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 198,
+          "CodeHex": "0xC6",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 200,
+          "CodeHex": "0xC8",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 201,
+          "CodeHex": "0xC9",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 204,
+          "CodeHex": "0xCC",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "NonContinuous",
+          "ReadStatus": "NotAttempted",
+          "Values": [
+            {
+              "Value": 1,
+              "ValueHex": "0x01"
+            },
+            {
+              "Value": 2,
+              "ValueHex": "0x02"
+            },
+            {
+              "Value": 3,
+              "ValueHex": "0x03"
+            },
+            {
+              "Value": 4,
+              "ValueHex": "0x04"
+            },
+            {
+              "Value": 5,
+              "ValueHex": "0x05"
+            },
+            {
+              "Value": 6,
+              "ValueHex": "0x06"
+            },
+            {
+              "Value": 7,
+              "ValueHex": "0x07"
+            },
+            {
+              "Value": 9,
+              "ValueHex": "0x09"
+            },
+            {
+              "Value": 10,
+              "ValueHex": "0x0A"
+            },
+            {
+              "Value": 11,
+              "ValueHex": "0x0B"
+            },
+            {
+              "Value": 12,
+              "ValueHex": "0x0C"
+            },
+            {
+              "Value": 13,
+              "ValueHex": "0x0D"
+            },
+            {
+              "Value": 14,
+              "ValueHex": "0x0E"
+            },
+            {
+              "Value": 18,
+              "ValueHex": "0x12"
+            },
+            {
+              "Value": 20,
+              "ValueHex": "0x14"
+            },
+            {
+              "Value": 22,
+              "ValueHex": "0x16"
+            },
+            {
+              "Value": 30,
+              "ValueHex": "0x1E"
+            },
+            {
+              "Value": 36,
+              "ValueHex": "0x24"
+            }
+          ]
+        },
+        {
+          "Code": 214,
+          "CodeHex": "0xD6",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "NonContinuous",
+          "ReadStatus": "NotAttempted",
+          "Values": [
+            {
+              "Value": 1,
+              "ValueHex": "0x01"
+            },
+            {
+              "Value": 4,
+              "ValueHex": "0x04"
+            }
+          ]
+        },
+        {
+          "Code": 220,
+          "CodeHex": "0xDC",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "NonContinuous",
+          "ReadStatus": "NotAttempted",
+          "Values": [
+            {
+              "Value": 0,
+              "ValueHex": "0x00"
+            },
+            {
+              "Value": 11,
+              "ValueHex": "0x0B"
+            },
+            {
+              "Value": 12,
+              "ValueHex": "0x0C"
+            },
+            {
+              "Value": 13,
+              "ValueHex": "0x0D"
+            },
+            {
+              "Value": 14,
+              "ValueHex": "0x0E"
+            },
+            {
+              "Value": 15,
+              "ValueHex": "0x0F"
+            },
+            {
+              "Value": 16,
+              "ValueHex": "0x10"
+            }
+          ]
+        },
+        {
+          "Code": 223,
+          "CodeHex": "0xDF",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 237,
+          "CodeHex": "0xED",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        },
+        {
+          "Code": 248,
+          "CodeHex": "0xF8",
+          "Name": "Unknown",
+          "IsCataloged": false,
+          "Kind": "Unknown",
+          "ReadStatus": "NotAttempted",
+          "Values": []
+        }
+      ]
+    }
+  ]
+}

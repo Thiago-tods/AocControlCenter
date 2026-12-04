@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App.Name" xml:space="preserve"><value>AOC Control Center</value></data>
+  <data name="Nav.Dashboard" xml:space="preserve"><value>Dashboard</value></data>
+  <data name="Nav.Picture" xml:space="preserve"><value>Picture</value></data>
+  <data name="Nav.Color" xml:space="preserve"><value>Color</value></data>
+  <data name="Nav.Display" xml:space="preserve"><value>Display</value></data>
+  <data name="Nav.Profiles" xml:space="preserve"><value>Profiles</value></data>
+  <data name="Nav.Diagnostics" xml:space="preserve"><value>Diagnostics</value></data>
+  <data name="Nav.Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Common.Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Connection.Detecting" xml:space="preserve"><value>Detecting…</value></data>
+  <data name="Connection.Connected" xml:space="preserve"><value>Connected</value></data>
+  <data name="Connection.Disconnected" xml:space="preserve"><value>Disconnected</value></data>
+  <data name="Connection.Error" xml:space="preserve"><value>Error</value></data>
+  <data name="Connection.Message.Detecting" xml:space="preserve"><value>Looking for your monitor…</value></data>
+  <data name="Connection.Message.Connected" xml:space="preserve"><value>Monitor connected.</value></data>
+  <data name="Connection.Message.Disconnected" xml:space="preserve"><value>No monitor detected over DDC/CI. Reconnect the cable or enable DDC/CI in the monitor menu; the app keeps looking.</value></data>
+  <data name="Connection.Message.Error" xml:space="preserve"><value>Monitor discovery failed. See Diagnostics for details; the app will retry.</value></data>
+  <data name="Connection.Hint.Ddc" xml:space="preserve"><value>DDC/CI is working. Values below are read from the monitor.</value></data>
+  <data name="Connection.Hint.NoDdc" xml:space="preserve"><value>The monitor was found but did not answer over DDC/CI, so its settings cannot be read.</value></data>
+  <data name="Value.Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Value.NotSupported" xml:space="preserve"><value>Not supported</value></data>
+  <data name="Value.ReadFailed" xml:space="preserve"><value>Read failed</value></data>
+  <data name="Value.NotRead" xml:space="preserve"><value>Not read</value></data>
+  <data name="Value.NoMonitor" xml:space="preserve"><value>No monitor</value></data>
+  <data name="Value.HardwareDefault" xml:space="preserve"><value>Hardware default</value></data>
+  <data name="Dashboard.Subtitle" xml:space="preserve"><value>Live status of your monitor</value></data>
+  <data name="Dashboard.Model" xml:space="preserve"><value>Detected monitor</value></data>
+  <data name="Dashboard.Input" xml:space="preserve"><value>Active input</value></data>
+  <data name="Dashboard.Brightness" xml:space="preserve"><value>Brightness</value></data>
+  <data name="Dashboard.Contrast" xml:space="preserve"><value>Contrast</value></data>
+  <data name="Dashboard.Resolution" xml:space="preserve"><value>Resolution</value></data>
+  <data name="Dashboard.RefreshRate" xml:space="preserve"><value>Refresh rate</value></data>
+  <data name="Dashboard.Profile" xml:space="preserve"><value>Active profile</value></data>
+  <data name="Dashboard.NoProfile" xml:space="preserve"><value>None</value></data>
+  <data name="Picture.Subtitle" xml:space="preserve"><value>Brightness and contrast, verified by read-back</value></data>
+  <data name="Picture.Brightness" xml:space="preserve"><value>Brightness</value></data>
+  <data name="Picture.Contrast" xml:space="preserve"><value>Contrast</value></data>
+  <data name="Picture.Restore" xml:space="preserve"><value>Restore original values</value></data>
+  <data name="Picture.RestoreHint" xml:space="preserve"><value>Before your first change, the app saves the monitor's values. You can put them back at any time.</value></data>
+  <data name="Picture.RestoreButton" xml:space="preserve"><value>Restore</value></data>
+  <data name="Picture.NoRestorePoint" xml:space="preserve"><value>Nothing to restore yet: no change has been made in this session.</value></data>
+  <data name="Picture.RestoreVerified" xml:space="preserve"><value>Original values restored and verified.</value></data>
+  <data name="Picture.RestoreFailed" xml:space="preserve"><value>Restoring did not complete or could not be verified. See Diagnostics.</value></data>
+  <data name="Picture.SafetyNote" xml:space="preserve"><value>Nothing is written when the app starts. A change is sent only after you stop moving a slider, and is reported as done only after the monitor confirms it.</value></data>
+  <data name="Slider.Pending" xml:space="preserve"><value>Waiting for you to stop…</value></data>
+  <data name="Slider.Applying" xml:space="preserve"><value>Applying and verifying…</value></data>
+  <data name="Slider.Verified" xml:space="preserve"><value>Verified: the monitor now reports {0}</value></data>
+  <data name="Slider.AlreadyAt" xml:space="preserve"><value>Already at {0}; nothing was sent</value></data>
+  <data name="Slider.UnverifiedMismatch" xml:space="preserve"><value>Sent {0}, but the monitor reports {1}. Not verified.</value></data>
+  <data name="Slider.UnverifiedNoReadback" xml:space="preserve"><value>Sent, but the monitor could not confirm the new value.</value></data>
+  <data name="Slider.WriteFailed" xml:space="preserve"><value>The monitor did not accept the change.</value></data>
+  <data name="Slider.UnexpectedError" xml:space="preserve"><value>Something unexpected went wrong.</value></data>
+  <data name="Slider.Unavailable.NoMonitor" xml:space="preserve"><value>No monitor is connected.</value></data>
+  <data name="Slider.Unavailable.Unknown" xml:space="preserve"><value>Support could not be determined because the monitor did not return its capabilities.</value></data>
+  <data name="Slider.Unavailable.NotSupported" xml:space="preserve"><value>This monitor does not list this control.</value></data>
+  <data name="Slider.Unavailable.Unreadable" xml:space="preserve"><value>The current value could not be read, so changes are disabled.</value></data>
+  <data name="Reject.HardwareUnavailable" xml:space="preserve"><value>Hardware access is not available.</value></data>
+  <data name="Reject.SelectorMissing" xml:space="preserve"><value>No monitor was selected.</value></data>
+  <data name="Reject.MonitorNotFound" xml:space="preserve"><value>The monitor was not found. It may have been disconnected.</value></data>
+  <data name="Reject.AmbiguousMonitor" xml:space="preserve"><value>More than one monitor matches; nothing was changed.</value></data>
+  <data name="Reject.CapabilitiesUnavailable" xml:space="preserve"><value>The monitor did not report its capabilities; nothing was changed.</value></data>
+  <data name="Reject.FeatureNotSupported" xml:space="preserve"><value>The monitor does not list this feature; nothing was changed.</value></data>
+  <data name="Reject.FeatureShapeUnexpected" xml:space="preserve"><value>The monitor describes this feature in an unexpected way; nothing was changed.</value></data>
+  <data name="Reject.CurrentValueUnreadable" xml:space="preserve"><value>The current value could not be read; nothing was changed.</value></data>
+  <data name="Reject.ValueOutOfRange" xml:space="preserve"><value>The value is above what the monitor allows; nothing was changed.</value></data>
+  <data name="Reject.SnapshotFailed" xml:space="preserve"><value>The safety snapshot could not be saved, so nothing was changed.</value></data>
+  <data name="Support.Supported" xml:space="preserve"><value>Supported</value></data>
+  <data name="Support.Unsupported" xml:space="preserve"><value>Not supported</value></data>
+  <data name="Support.Unknown" xml:space="preserve"><value>Support unknown</value></data>
+  <data name="Read.NotAttempted" xml:space="preserve"><value>Not read</value></data>
+  <data name="Read.Readable" xml:space="preserve"><value>Readable</value></data>
+  <data name="Read.Unreadable" xml:space="preserve"><value>Unreliable value</value></data>
+  <data name="Read.Failed" xml:space="preserve"><value>Read failed</value></data>
+  <data name="Color.Subtitle" xml:space="preserve"><value>RGB gains and color preset, verified by read-back</value></data>
+  <data name="Color.Gains" xml:space="preserve"><value>RGB gain</value></data>
+  <data name="Color.Red" xml:space="preserve"><value>Red</value></data>
+  <data name="Color.Green" xml:space="preserve"><value>Green</value></data>
+  <data name="Color.Blue" xml:space="preserve"><value>Blue</value></data>
+  <data name="Color.Preset" xml:space="preserve"><value>Color preset</value></data>
+  <data name="Color.PresetCurrent" xml:space="preserve"><value>Current</value></data>
+  <data name="Color.PresetOptions" xml:space="preserve"><value>Available presets</value></data>
+  <data name="Display.Subtitle" xml:space="preserve"><value>Resolution, refresh rate and orientation of your displays</value></data>
+  <data name="Display.Resolution" xml:space="preserve"><value>Resolution</value></data>
+  <data name="Display.RefreshRate" xml:space="preserve"><value>Refresh rate</value></data>
+  <data name="Display.Orientation" xml:space="preserve"><value>Orientation</value></data>
+  <data name="Display.Device" xml:space="preserve"><value>Display</value></data>
+  <data name="Display.All" xml:space="preserve"><value>All displays</value></data>
+  <data name="Display.Primary" xml:space="preserve"><value>Primary</value></data>
+  <data name="Display.ThisMonitor" xml:space="preserve"><value>Controlled monitor</value></data>
+  <data name="Display.ReadOnlyNote" xml:space="preserve"><value>These values are shown for information. This app does not change Windows display settings.</value></data>
+  <data name="Orientation.Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Orientation.Landscape" xml:space="preserve"><value>Landscape</value></data>
+  <data name="Orientation.Portrait" xml:space="preserve"><value>Portrait</value></data>
+  <data name="Orientation.LandscapeFlipped" xml:space="preserve"><value>Landscape (flipped)</value></data>
+  <data name="Orientation.PortraitFlipped" xml:space="preserve"><value>Portrait (flipped)</value></data>
+  <data name="Profiles.Subtitle" xml:space="preserve"><value>Saved looks for your monitor</value></data>
+  <data name="Profiles.ComingSoon" xml:space="preserve"><value>Coming soon: profiles cannot be applied yet</value></data>
+  <data name="Profiles.Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="Profiles.CopySuffix" xml:space="preserve"><value>copy</value></data>
+  <data name="App.AlreadyRunning" xml:space="preserve"><value>AOC Control Center is already running. Look for it in the taskbar.</value></data>
+  <data name="Profile.Gaming" xml:space="preserve"><value>Gaming</value></data>
+  <data name="Profile.Gaming.Desc" xml:space="preserve"><value>1280 × 960 at 120 Hz for CS2 and competitive games.</value></data>
+  <data name="Profile.Work" xml:space="preserve"><value>Work</value></data>
+  <data name="Profile.Work.Desc" xml:space="preserve"><value>1920 × 1080 at 120 Hz for everyday work.</value></data>
+  <data name="Profile.Night" xml:space="preserve"><value>Night</value></data>
+  <data name="Profile.Night.Desc" xml:space="preserve"><value>Reduced brightness. The display mode is left as it is.</value></data>
+  <data name="Profile.Custom" xml:space="preserve"><value>Custom</value></data>
+  <data name="Profile.Custom.Desc" xml:space="preserve"><value>Your own settings. Nothing is changed until you configure it.</value></data>
+  <data name="Diag.Subtitle" xml:space="preserve"><value>Identity, DDC/CI status and recent activity</value></data>
+  <data name="Diag.Identity" xml:space="preserve"><value>Monitor identity</value></data>
+  <data name="Diag.Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Diag.HardwareId" xml:space="preserve"><value>Hardware ID</value></data>
+  <data name="Diag.DeviceId" xml:space="preserve"><value>Device ID</value></data>
+  <data name="Diag.Display" xml:space="preserve"><value>Display</value></data>
+  <data name="Diag.Ddc" xml:space="preserve"><value>DDC/CI status</value></data>
+  <data name="Diag.Mccs" xml:space="preserve"><value>MCCS version</value></data>
+  <data name="Diag.Protocol" xml:space="preserve"><value>Protocol</value></data>
+  <data name="Diag.Capabilities" xml:space="preserve"><value>Raw capabilities string</value></data>
+  <data name="Diag.Codes" xml:space="preserve"><value>Supported VCP codes</value></data>
+  <data name="Diag.Operations" xml:space="preserve"><value>Recent operations</value></data>
+  <data name="Diag.Errors" xml:space="preserve"><value>Errors</value></data>
+  <data name="Diag.NoErrors" xml:space="preserve"><value>No errors in the latest discovery.</value></data>
+  <data name="Diag.DdcOk" xml:space="preserve"><value>Working (capabilities read on attempt {0})</value></data>
+  <data name="Diag.DdcFailed" xml:space="preserve"><value>No answer after {0} attempt(s). {1}</value></data>
+  <data name="Diag.UnknownFeature" xml:space="preserve"><value>Unknown feature</value></data>
+  <data name="Diag.ParseIssue" xml:space="preserve"><value>Capabilities parse issue</value></data>
+  <data name="Settings.Subtitle" xml:space="preserve"><value>Language, theme and startup</value></data>
+  <data name="Settings.Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Settings.Language.Desc" xml:space="preserve"><value>Applied immediately.</value></data>
+  <data name="Settings.Language.System" xml:space="preserve"><value>Windows default</value></data>
+  <data name="Settings.Theme" xml:space="preserve"><value>Theme</value></data>
+  <data name="Settings.Theme.Desc" xml:space="preserve"><value>Dark is the default.</value></data>
+  <data name="Settings.Theme.Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Settings.Theme.Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Settings.Theme.System" xml:space="preserve"><value>Match Windows</value></data>
+  <data name="Settings.Startup" xml:space="preserve"><value>Start with Windows</value></data>
+  <data name="Settings.Startup.Desc" xml:space="preserve"><value>Off by default. Starting the app only reads the monitor; it never changes its settings.</value></data>
+  <data name="Settings.DataFolder" xml:space="preserve"><value>Data folder</value></data>
+  <data name="Settings.CrashReports" xml:space="preserve"><value>Crash reports</value></data>
+  <data name="About.Hardware" xml:space="preserve"><value>Verified on an AOC 22B30HM23: brightness, contrast and red gain. Implemented but not yet verified on hardware: green and blue gain, input switching, color presets (one write was rejected by the monitor) and Windows display changes. Display changes from profiles stay off until you turn them on. Not affiliated with or endorsed by AOC.</value></data>
+  <data name="About.Privacy" xml:space="preserve"><value>Nothing is sent over the network. Crash reports are saved on this computer only; share them if you choose to.</value></data>
+  <data name="Issue.InvalidName" xml:space="preserve"><value>Enter a name of 1 to 60 characters that no other profile uses.</value></data>
+  <data name="Issue.InvalidValue" xml:space="preserve"><value>{0}: the value is not valid.</value></data>
+  <data name="Issue.InvalidExecutable" xml:space="preserve"><value>The program must be a file name such as cs2.exe, not a path.</value></data>
+  <data name="Issue.MonitorUnavailable" xml:space="preserve"><value>The monitor is not connected.</value></data>
+  <data name="Issue.FeatureUnsupported" xml:space="preserve"><value>{0} is not supported by this monitor.</value></data>
+  <data name="Issue.FeatureNotReadable" xml:space="preserve"><value>{0} cannot be read, so it could not be restored.</value></data>
+  <data name="Issue.FeatureUnverified" xml:space="preserve"><value>{0} is supported but has not been verified on this monitor's hardware.</value></data>
+  <data name="Issue.DisplayUnavailable" xml:space="preserve"><value>The display for the selected monitor was not found.</value></data>
+  <data name="Issue.ModeUnsupported" xml:space="preserve"><value>The display does not list the requested mode.</value></data>
+  <data name="Issue.DisplayChangesDisabled" xml:space="preserve"><value>Display changes from profiles are turned off, so the display part is skipped.</value></data>
+  <data name="File.NotJson" xml:space="preserve"><value>The file is not a valid profile file.</value></data>
+  <data name="File.Empty" xml:space="preserve"><value>The file is empty.</value></data>
+  <data name="File.TooLarge" xml:space="preserve"><value>The file is too large to be a profile file.</value></data>
+  <data name="File.NewerVersion" xml:space="preserve"><value>The file was made by a newer version of AOC Control Center.</value></data>
+  <data name="File.InvalidVersion" xml:space="preserve"><value>The file has an invalid version number.</value></data>
+  <data name="File.Unexpected" xml:space="preserve"><value>The file has unexpected content.</value></data>
+  <data name="File.TooManyProfiles" xml:space="preserve"><value>The file has too many profiles.</value></data>
+  <data name="File.NoProfiles" xml:space="preserve"><value>The file contains no profiles.</value></data>
+  <data name="Result.Busy" xml:space="preserve"><value>Another profile is being applied.</value></data>
+  <data name="Result.NothingToRestore" xml:space="preserve"><value>There is nothing to restore.</value></data>
+  <data name="App.StartupFailed" xml:space="preserve"><value>AOC Control Center could not start: {0}</value></data>
+  <data name="Setting.General" xml:space="preserve"><value>Profile</value></data>
+  <data name="Setting.Resolution" xml:space="preserve"><value>Resolution</value></data>
+  <data name="Setting.RefreshRate" xml:space="preserve"><value>Refresh rate</value></data>
+  <data name="Setting.Orientation" xml:space="preserve"><value>Orientation</value></data>
+  <data name="Setting.Brightness" xml:space="preserve"><value>Brightness</value></data>
+  <data name="Setting.Contrast" xml:space="preserve"><value>Contrast</value></data>
+  <data name="Setting.RedGain" xml:space="preserve"><value>Red gain</value></data>
+  <data name="Setting.GreenGain" xml:space="preserve"><value>Green gain</value></data>
+  <data name="Setting.BlueGain" xml:space="preserve"><value>Blue gain</value></data>
+  <data name="Setting.Executable" xml:space="preserve"><value>Program</value></data>
+  <data name="Settings.About" xml:space="preserve"><value>About</value></data>
+  <data name="Settings.Version" xml:space="preserve"><value>Version</value></data>
+  <data name="Settings.Runtime" xml:space="preserve"><value>.NET runtime</value></data>
+  <data name="Settings.OS" xml:space="preserve"><value>Operating system</value></data>
+  <data name="Settings.SaveFailed" xml:space="preserve"><value>The setting could not be saved: {0}</value></data>
+  <data name="Nav.Input" xml:space="preserve"><value>Input</value></data>
+  <data name="Monitor.Section" xml:space="preserve"><value>Monitor</value></data>
+  <data name="Monitor.Unknown" xml:space="preserve"><value>Unknown monitor</value></data>
+  <data name="Monitor.NotConnected" xml:space="preserve"><value>Not connected</value></data>
+  <data name="Monitor.Duplicate" xml:space="preserve"><value>Another monitor has the same hardware ID; this one is told apart by its device instance.</value></data>
+  <data name="Monitor.Indistinguishable" xml:space="preserve"><value>Cannot be told apart from another monitor, so it cannot be selected.</value></data>
+  <data name="Monitor.NoDdc" xml:space="preserve"><value>This monitor did not answer over DDC/CI.</value></data>
+  <data name="Connection.SelectionRequired" xml:space="preserve"><value>Choose a monitor</value></data>
+  <data name="Connection.Message.SelectionRequired" xml:space="preserve"><value>Several monitors are connected. Choose the one to control in the monitor list. Nothing is controlled until you do.</value></data>
+  <data name="Connection.Message.Ambiguous" xml:space="preserve"><value>The remembered monitor cannot be told apart from another one. Choose which monitor to control.</value></data>
+  <data name="Connection.Message.SelectedMissing" xml:space="preserve"><value>The selected monitor is not connected. Its controls are disabled until it returns; no other monitor is used instead.</value></data>
+  <data name="Connection.Message.ModelMismatch" xml:space="preserve"><value>A monitor with the saved hardware ID is connected, but its model differs from the one you selected. Select it again to confirm.</value></data>
+  <data name="Output.Unknown" xml:space="preserve"><value>Unknown connection</value></data>
+  <data name="Output.VGA" xml:space="preserve"><value>VGA</value></data>
+  <data name="Output.DVI" xml:space="preserve"><value>DVI</value></data>
+  <data name="Output.HDMI" xml:space="preserve"><value>HDMI</value></data>
+  <data name="Output.DisplayPort" xml:space="preserve"><value>DisplayPort</value></data>
+  <data name="Output.Internal" xml:space="preserve"><value>Built-in</value></data>
+  <data name="Output.Other" xml:space="preserve"><value>Other connector</value></data>
+  <data name="Color.GainsHint" xml:space="preserve"><value>Ranges come from the monitor. A change is sent after you stop moving a slider and is reported done only after the monitor confirms it.</value></data>
+  <data name="Color.PresetHint" xml:space="preserve"><value>Only presets this monitor confirmed are listed. Changing the preset can also change the RGB gains; they are read again afterwards.</value></data>
+  <data name="Preset.Native" xml:space="preserve"><value>Display native</value></data>
+  <data name="Preset.User" xml:space="preserve"><value>User {0}</value></data>
+  <data name="Preset.Verified" xml:space="preserve"><value>Preset is now {0}, confirmed by the monitor.</value></data>
+  <data name="Preset.AlreadyAt" xml:space="preserve"><value>Already on {0}; nothing was sent.</value></data>
+  <data name="Preset.UnverifiedMismatch" xml:space="preserve"><value>Sent {0}, but the monitor reports {1}. Not verified.</value></data>
+  <data name="Preset.UnverifiedNoReadback" xml:space="preserve"><value>Sent, but the monitor could not confirm the new preset.</value></data>
+  <data name="Preset.ConfirmTitle" xml:space="preserve"><value>Change color preset?</value></data>
+  <data name="Preset.ConfirmBody" xml:space="preserve"><value>Switch to {0}? A preset can move the RGB gains and some monitors refuse the change. Your current values are saved first and can be restored.</value></data>
+  <data name="Preset.ConfirmYes" xml:space="preserve"><value>Switch to {0}</value></data>
+  <data name="Preset.DeviceRejectedUnchanged" xml:space="preserve"><value>The monitor refused {0} (DDC/CI bus error). The preset is still {1}; nothing was changed.</value></data>
+  <data name="Preset.DeviceRejectedUnknown" xml:space="preserve"><value>The monitor refused {0} (DDC/CI bus error) and its current preset could not be read. Press Refresh to check.</value></data>
+  <data name="Preset.DeviceRejectedChanged" xml:space="preserve"><value>The monitor reported an error for {0} but now shows {1}. Check the preset.</value></data>
+  <data name="Value.UnknownCode" xml:space="preserve"><value>Unknown (0x{0:X2})</value></data>
+  <data name="Discrete.NoOptions" xml:space="preserve"><value>The monitor lists this feature but no selectable values.</value></data>
+  <data name="Reject.ValueNotAllowed" xml:space="preserve"><value>The monitor does not list that value; nothing was changed.</value></data>
+  <data name="Reject.ConfirmationRequired" xml:space="preserve"><value>Switching the input needs your explicit confirmation; nothing was changed.</value></data>
+  <data name="Input.Subtitle" xml:space="preserve"><value>Current input and available sources</value></data>
+  <data name="Input.Current" xml:space="preserve"><value>Current input</value></data>
+  <data name="Input.Available" xml:space="preserve"><value>Available inputs</value></data>
+  <data name="Input.Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Input.Switch" xml:space="preserve"><value>Switch</value></data>
+  <data name="Input.ConfirmTitle" xml:space="preserve"><value>Switch input?</value></data>
+  <data name="Input.ConfirmBody" xml:space="preserve"><value>Switch to {0}? The display may go blank or disconnect for several seconds, and Windows may rearrange your windows. Make sure the source connected to {0} is turned on.</value></data>
+  <data name="Input.ConfirmYes" xml:space="preserve"><value>Switch to {0}</value></data>
+  <data name="Input.ConfirmNo" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Input.Switching" xml:space="preserve"><value>Switching to {0}…</value></data>
+  <data name="Input.Waiting" xml:space="preserve"><value>Waiting for the monitor to answer. The screen may go blank for a few seconds.</value></data>
+  <data name="Input.Confirmed" xml:space="preserve"><value>Input is now {0}, confirmed by the monitor.</value></data>
+  <data name="Input.ConfirmedAfterReconnect" xml:space="preserve"><value>The monitor answered again and reports {0}.</value></data>
+  <data name="Input.Mismatch" xml:space="preserve"><value>The monitor answered again on {1}, not {0}. Nothing else was changed.</value></data>
+  <data name="Input.NoResponse" xml:space="preserve"><value>The monitor did not answer within {0} s, so the switch is not confirmed. It may be showing {1} with no signal. Use the monitor's buttons to change input, or wait and press Refresh.</value></data>
+  <data name="Input.Failed" xml:space="preserve"><value>The monitor did not accept the command. The input was not changed.</value></data>
+  <data name="Input.Already" xml:space="preserve"><value>Already on {0}; nothing was sent.</value></data>
+  <data name="Input.Safety" xml:space="preserve"><value>The input is never switched automatically or at startup. A switch is sent only after you confirm it, and it is reported as done only after the monitor confirms it.</value></data>
+  <data name="Display.Selector" xml:space="preserve"><value>Display</value></data>
+  <data name="Display.Current" xml:space="preserve"><value>Current:</value></data>
+  <data name="Display.Apply" xml:space="preserve"><value>Apply</value></data>
+  <data name="Display.Scaling" xml:space="preserve"><value>Scaling</value></data>
+  <data name="Display.ScalingUnknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Display.ScalingNote" xml:space="preserve"><value>Read-only. Change scaling in Windows Settings; this app never modifies it.</value></data>
+  <data name="Display.Interlaced" xml:space="preserve"><value>interlaced</value></data>
+  <data name="Display.Status.Active" xml:space="preserve"><value>Connected</value></data>
+  <data name="Display.Status.Inactive" xml:space="preserve"><value>Not attached</value></data>
+  <data name="Display.Cs2.Title" xml:space="preserve"><value>CS2 preparation</value></data>
+  <data name="Display.Cs2.Found" xml:space="preserve"><value>{0} at {1} is the highest rate Windows lists for this display.</value></data>
+  <data name="Display.Cs2.None" xml:space="preserve"><value>This display does not list {0}. Nothing can be prepared.</value></data>
+  <data name="Display.Cs2.Select" xml:space="preserve"><value>Select in pickers</value></data>
+  <data name="Display.Cs2.Note" xml:space="preserve"><value>Only fills the pickers. Press Apply to change the display; you will be asked to confirm.</value></data>
+  <data name="Display.SafetyNote" xml:space="preserve"><value>Every change is saved as a recovery snapshot first, verified after it is applied, and reverts automatically unless you keep it.</value></data>
+  <data name="Display.Confirm.Title" xml:space="preserve"><value>Keep these display settings?</value></data>
+  <data name="Display.Confirm.Body" xml:space="preserve"><value>If you do not respond, the previous settings come back automatically.</value></data>
+  <data name="Display.Confirm.New" xml:space="preserve"><value>New settings</value></data>
+  <data name="Display.Confirm.Previous" xml:space="preserve"><value>Previous settings</value></data>
+  <data name="Display.Confirm.Remaining" xml:space="preserve"><value>Reverting in {0} s</value></data>
+  <data name="Display.Confirm.Keep" xml:space="preserve"><value>Keep changes</value></data>
+  <data name="Display.Confirm.Revert" xml:space="preserve"><value>Revert changes</value></data>
+  <data name="Display.Recovery.Title" xml:space="preserve"><value>The previous display settings could NOT be restored automatically</value></data>
+  <data name="Display.Recovery.Instructions" xml:space="preserve"><value>Press Win+Ctrl+Shift+B to reset the graphics driver, then right-click the desktop &gt; Display settings and choose the resolution, refresh rate and orientation manually. The recovery snapshot is saved at: {0}. Windows reported: {1}</value></data>
+  <data name="Display.Interrupted.Title" xml:space="preserve"><value>A display change was not confirmed</value></data>
+  <data name="Display.Interrupted" xml:space="preserve"><value>The app stopped while waiting for you to confirm: {0} ({1}). Nothing is changed automatically.</value></data>
+  <data name="Display.Restore" xml:space="preserve"><value>Restore previous settings</value></data>
+  <data name="Display.Result.Pending" xml:space="preserve"><value>Applied and verified. Waiting for confirmation.</value></data>
+  <data name="Display.Result.Confirmed" xml:space="preserve"><value>Change kept.</value></data>
+  <data name="Display.Result.ConfirmedSession" xml:space="preserve"><value>Change kept for this session only; Windows could not save it.</value></data>
+  <data name="Display.Result.Rejected" xml:space="preserve"><value>Nothing was changed.</value></data>
+  <data name="Display.Result.NoChange" xml:space="preserve"><value>The display is already in that mode.</value></data>
+  <data name="Display.Result.NativeFailure" xml:space="preserve"><value>Windows refused the change. The previous settings were restored.</value></data>
+  <data name="Display.Result.VerificationFailed" xml:space="preserve"><value>Windows did not end up in the requested mode. The previous settings were restored.</value></data>
+  <data name="Display.Result.Reverted" xml:space="preserve"><value>Previous settings restored.</value></data>
+  <data name="Display.Result.Timeout" xml:space="preserve"><value>No confirmation in time. The previous settings were restored.</value></data>
+  <data name="Display.Result.Disconnected" xml:space="preserve"><value>The display was disconnected. The previous settings were restored where possible.</value></data>
+  <data name="Display.Result.Cancelled" xml:space="preserve"><value>The change was cancelled and the previous settings were restored.</value></data>
+  <data name="Display.Result.RecoveryFailed" xml:space="preserve"><value>Recovery failed. Follow the manual steps shown above.</value></data>
+  <data name="Common.Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Common.Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Profiles.Import" xml:space="preserve"><value>Import</value></data>
+  <data name="Profiles.RestoreDefaults" xml:space="preserve"><value>Restore defaults</value></data>
+  <data name="Profiles.Create" xml:space="preserve"><value>New profile</value></data>
+  <data name="Profiles.Active" xml:space="preserve"><value>Active profile</value></data>
+  <data name="Profiles.ActiveBadge" xml:space="preserve"><value>Active</value></data>
+  <data name="Profiles.CancelRunning" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Profiles.RestoreLast" xml:space="preserve"><value>Restore previous settings</value></data>
+  <data name="Profiles.Gate.Title" xml:space="preserve"><value>Allow profiles to change the display mode</value></data>
+  <data name="Profiles.Gate.Note" xml:space="preserve"><value>When off, profiles only apply monitor settings and skip resolution, refresh rate and orientation.</value></data>
+  <data name="Profiles.Gate.Warning" xml:space="preserve"><value>Display-mode changes from profiles have not been verified on hardware yet. Keep this off until you have tested them on your own display.</value></data>
+  <data name="Profiles.Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Profiles.Duplicate" xml:space="preserve"><value>Duplicate</value></data>
+  <data name="Profiles.Export" xml:space="preserve"><value>Export</value></data>
+  <data name="Profiles.Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Profiles.Partial" xml:space="preserve"><value>applied partially</value></data>
+  <data name="Profiles.NoneActive" xml:space="preserve"><value>None</value></data>
+  <data name="Profiles.NewName" xml:space="preserve"><value>New profile</value></data>
+  <data name="Profiles.Missing" xml:space="preserve"><value>(missing profile)</value></data>
+  <data name="Profiles.LoadError" xml:space="preserve"><value>Profiles could not be read and were set aside: {0}</value></data>
+  <data name="Profiles.Result" xml:space="preserve"><value>{0}: {1}.</value></data>
+  <data name="Profiles.Status.Applied" xml:space="preserve"><value>applied</value></data>
+  <data name="Profiles.Status.AppliedPartially" xml:space="preserve"><value>applied partially</value></data>
+  <data name="Profiles.Status.Rejected" xml:space="preserve"><value>rejected</value></data>
+  <data name="Profiles.Status.FailedRolledBack" xml:space="preserve"><value>failed and was rolled back</value></data>
+  <data name="Profiles.Status.NotConfirmed" xml:space="preserve"><value>not confirmed, rolled back</value></data>
+  <data name="Profiles.Status.Cancelled" xml:space="preserve"><value>cancelled</value></data>
+  <data name="Profiles.Status.RollbackIncomplete" xml:space="preserve"><value>failed, restoration incomplete</value></data>
+  <data name="Profiles.Status.Skipped" xml:space="preserve"><value>skipped</value></data>
+  <data name="Profiles.Trigger.Manual" xml:space="preserve"><value>Manual</value></data>
+  <data name="Profiles.Trigger.Startup" xml:space="preserve"><value>App start</value></data>
+  <data name="Profiles.Trigger.TimeOfDay" xml:space="preserve"><value>Time of day</value></data>
+  <data name="Profiles.Trigger.SessionUnlock" xml:space="preserve"><value>Windows unlock</value></data>
+  <data name="Profiles.Trigger.ApplicationStarted" xml:space="preserve"><value>Application started</value></data>
+  <data name="Profiles.Trigger.ApplicationClosed" xml:space="preserve"><value>Application closed</value></data>
+  <data name="Profiles.Trigger.AppExit" xml:space="preserve"><value>App exit</value></data>
+  <data name="Profiles.Trigger.Restore" xml:space="preserve"><value>Restore</value></data>
+  <data name="Profiles.Imported" xml:space="preserve"><value>Imported {0} profile(s).</value></data>
+  <data name="Profiles.ImportFailed" xml:space="preserve"><value>Import failed: {0}</value></data>
+  <data name="Profiles.Exported" xml:space="preserve"><value>Exported {0}.</value></data>
+  <data name="Profiles.ExportFailed" xml:space="preserve"><value>Export failed: {0}</value></data>
+  <data name="Automation.ClearOverride" xml:space="preserve"><value>Resume automation</value></data>
+  <data name="Automation.Title" xml:space="preserve"><value>Automation</value></data>
+  <data name="Automation.Note" xml:space="preserve"><value>Rules are off until you turn them on. A manual apply pauses automatic rules for 30 minutes.</value></data>
+  <data name="Automation.NewRule" xml:space="preserve"><value>New rule</value></data>
+  <data name="Automation.Override" xml:space="preserve"><value>Automation paused until {0}.</value></data>
+  <data name="Rule.Title" xml:space="preserve"><value>Automation rule</value></data>
+  <data name="Rule.Trigger" xml:space="preserve"><value>Trigger</value></data>
+  <data name="Rule.Profile" xml:space="preserve"><value>Profile</value></data>
+  <data name="Rule.Time" xml:space="preserve"><value>Time (HH:mm)</value></data>
+  <data name="Rule.Executable" xml:space="preserve"><value>Executable file name</value></data>
+  <data name="Rule.RestoreOnClose" xml:space="preserve"><value>Restore the previous profile on close</value></data>
+  <data name="Rule.Summary.Time" xml:space="preserve"><value>Every day at {0}: {1}</value></data>
+  <data name="Rule.Summary.App" xml:space="preserve"><value>When {0} runs: {1}</value></data>
+  <data name="Rule.Summary.Startup" xml:space="preserve"><value>At app start: {0}</value></data>
+  <data name="Rule.Summary.Unlock" xml:space="preserve"><value>When Windows unlocks: {0}</value></data>
+  <data name="Rule.Summary.Exit" xml:space="preserve"><value>When the app exits: {0}</value></data>
+  <data name="Rule.NewName" xml:space="preserve"><value>New rule</value></data>
+  <data name="Rule.NeedProfile" xml:space="preserve"><value>Choose a profile.</value></data>
+  <data name="Rule.BadTime" xml:space="preserve"><value>Enter a time such as 22:00.</value></data>
+  <data name="Rule.BadExecutable" xml:space="preserve"><value>Enter only the file name, for example cs2.exe.</value></data>
+  <data name="Trigger.TimeOfDay" xml:space="preserve"><value>Time of day</value></data>
+  <data name="Trigger.ApplicationRunning" xml:space="preserve"><value>Application running</value></data>
+  <data name="Trigger.Startup" xml:space="preserve"><value>App start</value></data>
+  <data name="Trigger.SessionUnlock" xml:space="preserve"><value>Windows unlock</value></data>
+  <data name="Trigger.AppExit" xml:space="preserve"><value>App exit</value></data>
+  <data name="Editor.Title" xml:space="preserve"><value>Edit profile</value></data>
+  <data name="Editor.Name" xml:space="preserve"><value>Name</value></data>
+  <data name="Editor.Description" xml:space="preserve"><value>Description</value></data>
+  <data name="Editor.Executable" xml:space="preserve"><value>Associated application (file name, optional)</value></data>
+  <data name="Editor.Windows" xml:space="preserve"><value>Windows display</value></data>
+  <data name="Editor.DisplayNote" xml:space="preserve"><value>Only modes Windows lists for your display can be applied. Settings left off stay unchanged.</value></data>
+  <data name="Editor.ChangeResolution" xml:space="preserve"><value>Change resolution (for example 1280 × 960)</value></data>
+  <data name="Editor.ChangeRefresh" xml:space="preserve"><value>Change refresh rate in Hz (for example 120)</value></data>
+  <data name="Editor.ChangeOrientation" xml:space="preserve"><value>Change orientation</value></data>
+  <data name="Editor.Monitor" xml:space="preserve"><value>Monitor</value></data>
+  <data name="Editor.MonitorNote" xml:space="preserve"><value>Values are percentages. Color gains appear only when the monitor reports them.</value></data>
+  <data name="Editor.Brightness" xml:space="preserve"><value>Change brightness</value></data>
+  <data name="Editor.Contrast" xml:space="preserve"><value>Change contrast</value></data>
+  <data name="Editor.Red" xml:space="preserve"><value>Change red gain</value></data>
+  <data name="Editor.Green" xml:space="preserve"><value>Change green gain</value></data>
+  <data name="Editor.Blue" xml:space="preserve"><value>Change blue gain</value></data>
+  <data name="Editor.BadResolution" xml:space="preserve"><value>Enter a resolution such as 1920 × 1080.</value></data>
+  <data name="Editor.BadRefresh" xml:space="preserve"><value>Enter a refresh rate such as 120 or 59.94.</value></data>
+  <data name="Editor.DisplayHint" xml:space="preserve"><value>Current mode: {0} at {1} Hz</value></data>
+  <data name="Pending.ApplyTitle" xml:space="preserve"><value>Apply {0}?</value></data>
+  <data name="Pending.ApplyBody" xml:space="preserve"><value>This changes the Windows display mode. You will have a few seconds to keep it; otherwise the previous mode is restored.</value></data>
+  <data name="Pending.ApplyBodyGated" xml:space="preserve"><value>Display changes are turned off, so only the monitor settings will be applied.</value></data>
+  <data name="Pending.ApplyYes" xml:space="preserve"><value>Apply</value></data>
+  <data name="Pending.DeleteTitle" xml:space="preserve"><value>Delete {0}?</value></data>
+  <data name="Pending.DeleteBody" xml:space="preserve"><value>This cannot be undone.</value></data>
+  <data name="Pending.DeleteYes" xml:space="preserve"><value>Delete</value></data>
+  <data name="Pending.RestoreTitle" xml:space="preserve"><value>Restore the built-in profiles?</value></data>
+  <data name="Pending.RestoreBody" xml:space="preserve"><value>Gaming, Work, Night and Custom return to their defaults. Your other profiles are kept.</value></data>
+  <data name="Pending.RestoreYes" xml:space="preserve"><value>Restore</value></data>
+  <data name="History.Title" xml:space="preserve"><value>History</value></data>
+  <data name="History.Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="History.Empty" xml:space="preserve"><value>Nothing applied yet.</value></data>
+  <data name="Errors.Title" xml:space="preserve"><value>Errors</value></data>
+  <data name="Errors.Clear" xml:space="preserve"><value>Dismiss</value></data>
+  <data name="Summary.Display" xml:space="preserve"><value>Windows:</value></data>
+  <data name="Summary.Monitor" xml:space="preserve"><value>Monitor:</value></data>
+  <data name="Summary.None" xml:space="preserve"><value>Changes nothing.</value></data>
+  <data name="Feature.Brightness" xml:space="preserve"><value>Brightness</value></data>
+  <data name="Feature.Contrast" xml:space="preserve"><value>Contrast</value></data>
+  <data name="Feature.RedGain" xml:space="preserve"><value>Red</value></data>
+  <data name="Feature.GreenGain" xml:space="preserve"><value>Green</value></data>
+  <data name="Feature.BlueGain" xml:space="preserve"><value>Blue</value></data>
+</root>

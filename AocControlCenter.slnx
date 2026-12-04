@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AocControlCenter.App/AocControlCenter.App.csproj" />
+    <Project Path="src/AocControlCenter.Core/AocControlCenter.Core.csproj" />
+    <Project Path="src/AocControlCenter.Hardware/AocControlCenter.Hardware.csproj" />
+    <Project Path="src/AocControlCenter.Infrastructure/AocControlCenter.Infrastructure.csproj" />
+    <Project Path="src/AocControlCenter.Windows/AocControlCenter.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AocControlCenter.App.Tests/AocControlCenter.App.Tests.csproj" />
+    <Project Path="tests/AocControlCenter.Core.Tests/AocControlCenter.Core.Tests.csproj" />
+    <Project Path="tests/AocControlCenter.Hardware.Tests/AocControlCenter.Hardware.Tests.csproj" />
+  </Folder>
+</Solution>

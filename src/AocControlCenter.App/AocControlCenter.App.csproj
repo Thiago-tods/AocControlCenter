@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\AocControlCenter.Core\AocControlCenter.Core.csproj" />
+    <ProjectReference Include="..\AocControlCenter.Hardware\AocControlCenter.Hardware.csproj" />
+    <ProjectReference Include="..\AocControlCenter.Windows\AocControlCenter.Windows.csproj" />
+    <ProjectReference Include="..\AocControlCenter.Infrastructure\AocControlCenter.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="11.0.0" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>AocControlCenter</AssemblyName>
+    <RootNamespace>AocControlCenter.App</RootNamespace>
+    <AssemblyTitle>AOC Control Center</AssemblyTitle>
+    <ApplicationIcon>Assets/app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Keep only the languages the app ships (English, Brazilian Portuguese); drops the framework's other satellite folders. -->
+    <SatelliteResourceLanguages>en;pt-BR</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <!--
+    Production publish (dotnet publish with -c Release, -r win-x64 and self-contained true): a self-contained folder deployment.
+    Trimming is off (WPF, reflection-based DI and resource lookup are not trim-safe) and single-file is off (WPF native
+    libraries must be extracted at start; evaluated in docs/RELEASE_PROCESS.md). ReadyToRun is on for faster start.
+  -->
+  <PropertyGroup Condition="'$(RuntimeIdentifier)' == 'win-x64'">
+    <PublishTrimmed>false</PublishTrimmed>
+    <PublishSingleFile>false</PublishSingleFile>
+    <PublishReadyToRun>false</PublishReadyToRun>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <SelfContained>true</SelfContained>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets/app.ico" />
+  </ItemGroup>
+
+</Project>

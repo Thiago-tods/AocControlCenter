@@ -1,0 +1,11 @@
+# Issue chooser settings.
+#
+# No contact_links entry is defined on purpose. A contact link needs an absolute repository URL, and the repository
+# does not exist yet, so no URL is invented here.
+#
+# Security reports: once the owner enables GitHub private vulnerability reporting in the repository settings
+# (Settings > Code security > Private vulnerability reporting), GitHub adds a "Report a vulnerability" entry to the
+# issue chooser by itself, so nothing needs to be added here. It is NOT enabled yet. See SECURITY.md.
+#
+# Conduct reports are a different channel from security reports; see CODE_OF_CONDUCT.md.
+blank_issues_enabled: false

@@ -1,0 +1,6 @@
+# CODEOWNERS for AOC Control Center
+#
+# Decision: the repository owner is the sole code owner of every path.
+# The username below was confirmed by the owner on 2026-12-04.
+
+* @Thiago-tods

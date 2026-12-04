@@ -1,0 +1,39 @@
+name: Hardware report
+description: Report what you verified (or could not verify) on a real monitor
+labels: [hardware]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports help decide which features can be called verified. Only report what you actually observed on the monitor.
+        **Redact** serial numbers, device instance paths and local paths. The model name and hardware ID (for example `AOC2203`) are fine.
+  - type: input
+    id: monitor
+    attributes:
+      label: Monitor model and hardware ID
+    validations:
+      required: true
+  - type: input
+    id: connection
+    attributes:
+      label: Connection (DVI, HDMI, DisplayPort, VGA) and graphics adapter
+  - type: input
+    id: version
+    attributes:
+      label: App version
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Features tested and results
+      description: For each feature, what you did and what the monitor did (and the error code if there was one).
+    validations:
+      required: true
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: Privacy
+      options:
+        - label: I removed serial numbers, device instance paths and local paths from anything I pasted
+          required: true

@@ -1,0 +1,32 @@
+<Project>
+
+  <!-- Single source of truth for the release identity. Every assembly, the installer and the release manifest read this version. -->
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <Product>AOC Control Center</Product>
+    <Company>Thiago Oliveira da Silva</Company>
+    <Authors>Thiago Oliveira da Silva</Authors>
+    <Copyright>Copyright (c) 2026 Thiago Oliveira da Silva</Copyright>
+    <Description>Control center for the AOC 22B30HM23 monitor: picture, color, input, Windows display modes, profiles and automation.</Description>
+    <NeutralLanguage>en</NeutralLanguage>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+  </PropertyGroup>
+
+  <!-- Reproducible, path-independent debug information. Every project under this folder (including the release build, which
+       runs through scripts/Build-Release.ps1) records source and PDB paths as /_/... instead of the absolute folder the repository
+       was built from. The PDBs stay portable PDBs and keep their embedded-source behavior; nothing here changes either.
+       The root is taken from this file's own folder, so a clone anywhere maps the same way. -->
+  <PropertyGroup>
+    <Deterministic>true</Deterministic>
+    <DebugType>portable</DebugType>
+    <RepositoryRootDirectory>$([MSBuild]::NormalizeDirectory('$(MSBuildThisFileDirectory)'))</RepositoryRootDirectory>
+    <PathMap>$(RepositoryRootDirectory)=/_/</PathMap>
+  </PropertyGroup>
+
+</Project>

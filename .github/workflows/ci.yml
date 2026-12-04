@@ -1,0 +1,45 @@
+name: CI
+
+# Build and test only. No hardware tests, no publishing, no secrets, no artifacts uploaded.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore
+        run: dotnet restore
+
+      - name: Build (warnings are errors)
+        run: dotnet build --no-restore -c Release -warnaserror
+
+      - name: Test (fakes only; no monitor or display access)
+        # The opt-in physical tests (AOC_HARDWARE_TESTS, AOC_PHYSICAL_DISPLAY_TESTS, AOC_HARDWARE_CONTRAST_TEST)
+        # are deliberately not set here, so they are skipped.
+        # Every test project runs with a TRX log in ./TestResults, one file per project named <project>.trx.
+        # All projects run even if one fails (as `dotnet test` on the solution did), and any failure fails the step.
+        # Failed test names and messages are also printed in this step's log.
+        run: |
+          $failed = $false
+          foreach ($p in (Get-ChildItem tests -Directory).Name) {
+            dotnet test "tests/$p" --no-build -c Release --logger "trx;LogFileName=$p.trx" --results-directory TestResults
+            if ($LASTEXITCODE -ne 0) { $failed = $true }
+          }
+          if ($failed) { exit 1 }
